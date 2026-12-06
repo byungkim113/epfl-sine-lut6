@@ -19,6 +19,4 @@ python3 -B repro/sin_2027/check_all.py
 
 The program checks the SHA-256 manifest and compares each circuit with EPFL's original `arithmetic/sin.aig`. Both matched all 25 outputs on all 16,777,216 inputs. To test the checkers themselves, rerun with `--negative-control`. Both must identify the one altered output bit, `sin[0]` at input `0xffffff`. [Reproduction instructions](repro/sin_2027/REPRODUCE.md) · [Verification results](repro/sin_2027/results.json)
 
-The submission draft compares both designs with the published table and the open sine submissions. It also identifies the reference used for each equivalence check. [Submission draft](PULL_REQUEST.md)
-
 Byung Kim (Independent) and Yucheng Wang (University of Wisconsin-Madison). The EPFL reference files include the upstream [MIT license](LICENSE).
