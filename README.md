@@ -1,6 +1,6 @@
 # EPFL sine LUT-6 netlists
 
-Two circuits implement the EPFL `sin` benchmark for the 2027 size and depth tables. Both accept the same 24-bit input and produce the same 25 output bits.
+Two circuits implement the EPFL `sin` benchmark for the 2027 size and depth tables. Both accept the same 24-bit input and produce the same 25 output bits. [EPFL submission #110](https://github.com/lsils/benchmarks/pull/110)
 
 | Circuit | LUTs | Levels | Synthesis method |
 | --- | ---: | ---: | --- |
